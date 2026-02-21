@@ -38,4 +38,3 @@ Thumbs.db
 htmlcov/
 # Test files
 src/path_tracking/test/
-src/path_tracking/test/
