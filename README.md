@@ -68,7 +68,7 @@ ros2 launch path_tracking simulation.launch.py
 - The system strictly adheres to the **Model-View-Controller (MVC) decoupling paradigm** with the mathematical logic fully stateless, completely bypassing standard ROS structures. This architecture fundamentally ensures high maintainability and test coverage without spinning up ROS environments simply to test Spline curve equations.
 - A **Single Launch Pattern** is utilized to orchestrate the pipeline: Waypoints (global plan) -> Smoother/Traj Generator -> JSON Parameterized String -> Controller Node. 
 
-### Obstacle Avoidance (Extra Credit)
+### Obstacle Avoidance
 - An **Artificial Potential Field (APF)** algorithm was adopted specifically in `pure_pursuit.py`.
 - While traversing a trajectory, if an obstacle marker emits a euclidean distance below the configured radius of influence, a repulsive force scaling inversely relative to the collision distance applies a modified corrective heading to the baseline pure-pursuit steering output.
 
